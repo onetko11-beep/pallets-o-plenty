@@ -1,0 +1,827 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pallets O' Plenty — Emmetsburg, IA | Local Deals &amp; Facebook Auctions</title>
+  <meta
+    name="description"
+    content="Shop returned, open-box, and overstock goods by the piece inside the old church in Emmetsburg, Iowa. Local Facebook auctions, honest condition notes, and easy town pickup."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Mono:wght@500;600&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Skip Link -->
+  <a class="skip-link" href="#inventory">Skip to this week's finds</a>
+
+  <!-- Top Announcement Bar -->
+  <div class="announcement-bar" role="region" aria-label="Latest auction announcement">
+    <div class="container announcement-inner">
+      <p class="announcement-text">
+        <span class="pulse-dot" aria-hidden="true"></span>
+        <strong>Emmetsburg, IA:</strong> Individual deals unpacked inside the old church — plus local auctions on Facebook.
+      </p>
+      <a class="announcement-link" href="#auctions">How FB auctions work &rarr;</a>
+    </div>
+  </div>
+
+  <!-- Sticky Header (exact #212121 logo background for seamless blend) -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand-link" href="#top" aria-label="Pallets O' Plenty home">
+        <img
+          src="images/palletsoplentybrand.jpg"
+          alt="Pallets O' Plenty"
+          class="brand-logo"
+          width="839"
+          height="347"
+        />
+      </a>
+
+      <nav class="site-nav" id="siteNav" aria-label="Primary navigation">
+        <a href="#inventory">This Week's Finds</a>
+        <a href="#auctions">FB Auctions</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="#conditions">Condition Guide</a>
+        <a href="#faq">FAQ</a>
+        <a href="#visit">Visit Us</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="btn-hold-toggle"
+          id="openWatchlistBtn"
+          aria-controls="watchlistDrawer"
+          aria-expanded="false"
+        >
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+          </svg>
+          <span class="hold-label">Watchlist</span>
+          <span class="hold-badge" id="watchlistCount" aria-live="polite">0</span>
+        </button>
+
+        <button
+          type="button"
+          class="mobile-menu-btn"
+          id="mobileMenuBtn"
+          aria-label="Toggle navigation menu"
+          aria-controls="siteNav"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Emmetsburg, Iowa &middot; Inside the Old Church</span>
+          </div>
+
+          <h1 class="hero-title">
+            Big-Box Finds.<br />
+            <span class="accent-green">Emmetsburg Prices.</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            We unpack returned, open-box, and overstock merchandise right inside the old church in
+            Emmetsburg and offer it mostly by the piece—plus local Facebook auctions so neighbors can
+            snag great deals without paying retail or shipping.
+          </p>
+
+          <div class="hero-ctas">
+            <a href="#inventory" class="btn btn-primary btn-lg">Browse This Week's Finds</a>
+            <a href="#auctions" class="btn btn-ghost-light btn-lg">Facebook Auctions</a>
+          </div>
+
+          <dl class="hero-stats">
+            <div class="hero-stat">
+              <dt>By the Piece</dt>
+              <dd>No whole-pallet commitment</dd>
+            </div>
+            <div class="hero-stat">
+              <dt>FB Auctions</dt>
+              <dd>Bid locally right on Facebook</dd>
+            </div>
+            <div class="hero-stat">
+              <dt>Town Pickup</dt>
+              <dd>Easy pickup in Emmetsburg</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-photo-frame">
+            <img
+              src="images/hero-warehouse.jpg"
+              alt="Stacked wooden pallets and boxed surplus merchandise ready to be unpacked piece by piece"
+              class="hero-photo"
+              width="1280"
+              height="720"
+            />
+          </div>
+
+          <div class="pallet-tag-card" aria-label="Featured sample find">
+            <div class="tag-card-top">
+              <span class="mono-label">SAMPLE &middot; EM-052</span>
+              <span class="tag-pill">SINGLE PIECE</span>
+            </div>
+            <p class="tag-card-title">Enameled Dutch Oven (6 Qt)</p>
+            <div class="tag-card-bottom">
+              <div>
+                <span class="tag-retail">Est. Retail $129</span>
+                <span class="tag-price">$49</span>
+              </div>
+              <button type="button" class="tag-inspect-btn" data-open-lot="EM-052">
+                View Details &rarr;
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick Value Strip -->
+    <section class="value-strip" aria-label="Store highlights">
+      <div class="container value-grid">
+        <div class="value-item">
+          <span class="value-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg>
+          </span>
+          <div>
+            <strong>Sold by the Piece</strong>
+            <p>Pick up just the item you want—no need to buy a whole pallet.</p>
+          </div>
+        </div>
+        <div class="value-item">
+          <span class="value-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m14.5 12.5-8 8a2.119 2.119 0 1 1-3-3l8-8"/><path d="m16 16 6-6"/><path d="m8 8 6-6"/><path d="m9 7 8 8"/><path d="m21 11-8-8"/></svg>
+          </span>
+          <div>
+            <strong>Facebook Auctions</strong>
+            <p>Comment your bid on local posts and skip extra auction apps.</p>
+          </div>
+        </div>
+        <div class="value-item">
+          <span class="value-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"/><path d="m9 12 2 2 4-4"/></svg>
+          </span>
+          <div>
+            <strong>Honest Notes</strong>
+            <p>Overstock, Open Box, or As-Is clearly spelled out on each item.</p>
+          </div>
+        </div>
+        <div class="value-item">
+          <span class="value-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+          </span>
+          <div>
+            <strong>Right in Town</strong>
+            <p>Convenient local pickup at the old church in Emmetsburg.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- This Week's Finds -->
+    <section class="section inventory-section" id="inventory">
+      <div class="container">
+        <div class="section-header-split">
+          <div>
+            <p class="section-eyebrow">Concept Preview &middot; Sample Items</p>
+            <h2 class="section-title">This Week's Finds</h2>
+          </div>
+          <p class="section-lead">
+            Most items are sold individually—with the occasional bundle or bigger box lot. Save
+            favorites to your Watchlist to keep track of what you want to check out or ask about.
+          </p>
+        </div>
+
+        <!-- Category Tabs -->
+        <div class="filter-bar">
+          <div class="category-tabs" role="tablist" aria-label="Filter items by category" id="categoryTabs">
+            <button type="button" class="tab-btn is-active" role="tab" aria-selected="true" data-category="all">
+              All Finds
+            </button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-category="home">
+              Home &amp; Kitchen
+            </button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-category="tools">
+              Tools &amp; Hardware
+            </button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-category="electronics">
+              Electronics
+            </button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-category="outdoor">
+              Outdoor &amp; Patio
+            </button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-category="lots">
+              Bigger Lots
+            </button>
+          </div>
+
+          <div class="filter-controls">
+            <label class="search-field" for="lotSearch">
+              <span class="sr-only">Search items</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+              <input
+                type="search"
+                id="lotSearch"
+                placeholder="Search drills, dutch oven, headphones..."
+                autocomplete="off"
+              />
+            </label>
+
+            <label class="select-field" for="conditionFilter">
+              <span class="sr-only">Filter by condition</span>
+              <select id="conditionFilter">
+                <option value="all">All Conditions</option>
+                <option value="overstock">New Overstock</option>
+                <option value="openbox">Open Box</option>
+                <option value="returns">Returns (As-Is)</option>
+              </select>
+            </label>
+
+            <label class="select-field" for="sortSelect">
+              <span class="sr-only">Sort items</span>
+              <select id="sortSelect">
+                <option value="featured">Sort: Featured</option>
+                <option value="newest">Sort: Just Posted</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="savings-desc">Biggest % Savings</option>
+              </select>
+            </label>
+          </div>
+        </div>
+
+        <div class="inventory-meta">
+          <p id="resultsSummary" class="results-summary" aria-live="polite">Showing 9 sample finds</p>
+          <button type="button" class="link-reset" id="resetFiltersBtn" hidden>Reset filters</button>
+        </div>
+
+        <!-- Rendered via JS -->
+        <div class="lots-grid" id="lotsGrid"></div>
+
+        <!-- Empty Search State -->
+        <div class="empty-state" id="emptyState" hidden>
+          <h3>No matching items right now</h3>
+          <p>Try clearing your search, or sign up below to hear when fresh items are posted.</p>
+          <button type="button" class="btn btn-primary" id="emptyResetBtn">Show All Finds</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Local Facebook Auctions Section -->
+    <section class="section auction-section" id="auctions">
+      <div class="container bin-grid">
+        <div class="bin-photo-wrap">
+          <img
+            src="images/store-bins.jpg"
+            alt="Wooden crates and green-skirted tables holding unpacked household goods and single-piece deals"
+            class="bin-photo"
+            width="1024"
+            height="768"
+          />
+          <p class="photo-caption">
+            <strong>Concept preview:</strong> Photos here are stand-ins—real snaps from inside the
+            old church and current Facebook auction posts drop straight in.
+          </p>
+        </div>
+
+        <div class="bin-schedule-card">
+          <div class="bin-card-header">
+            <p class="section-eyebrow">Shop Right From Your Phone</p>
+            <h2 class="section-title">How Our Facebook Auctions Work</h2>
+            <p class="bin-card-sub">
+              Most items hit Facebook first so folks around Emmetsburg and Palo Alto County can
+              browse and bid without leaving the house.
+            </p>
+          </div>
+
+          <ol class="auction-step-list">
+            <li class="auction-step-row">
+              <span class="auction-step-num">1</span>
+              <div class="auction-step-info">
+                <strong>Fresh Finds Posted on Facebook</strong>
+                <span>Individual photos, quick notes, and starting prices go up when new items are unpacked.</span>
+              </div>
+            </li>
+            <li class="auction-step-row">
+              <span class="auction-step-num">2</span>
+              <div class="auction-step-info">
+                <strong>Comment Your Bid</strong>
+                <span>Drop your bid right in the comments—no accounts, credit cards, or extra auction fees.</span>
+              </div>
+            </li>
+            <li class="auction-step-row">
+              <span class="auction-step-num">3</span>
+              <div class="auction-step-info">
+                <strong>Highest Bid Wins</strong>
+                <span>When the post closes, the winning bidder gets a quick confirmation for pickup details.</span>
+              </div>
+            </li>
+            <li class="auction-step-row">
+              <span class="auction-step-num">4</span>
+              <div class="auction-step-info">
+                <strong>Easy Local Pickup</strong>
+                <span>Swing by the old church in Emmetsburg to pay and pick up your finds locally.</span>
+              </div>
+            </li>
+          </ol>
+
+          <div class="auction-cta-bar">
+            <a href="#visit" class="btn btn-primary">See Pickup Info</a>
+            <button type="button" class="btn btn-outline" id="fbPlaceholderBtn">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M13.5 22v-8h2.7l.4-3h-3.1V9.1c0-.9.3-1.5 1.6-1.5h1.6V4.9c-.3 0-1.3-.1-2.4-.1-2.4 0-4.1 1.5-4.1 4.2V11H7.5v3h2.7v8h3.3Z" />
+              </svg>
+              Facebook Page (Add Link)
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="section how-section" id="how-it-works">
+      <div class="container">
+        <div class="section-header-center">
+          <p class="section-eyebrow">Small-Town Liquidation</p>
+          <h2 class="section-title">How Pallets O' Plenty Works</h2>
+          <p class="section-lead">
+            Skip the gamble of buying a giant mystery pallet. We break loads down right in town so
+            you can grab single everyday finds at a fraction of retail.
+          </p>
+        </div>
+
+        <ol class="steps-grid">
+          <li class="step-card">
+            <span class="step-number">01</span>
+            <h3>Surplus Loads Come In</h3>
+            <p>
+              Returned, open-box, and overstock merchandise from major retailers makes its way to
+              our shop in Emmetsburg.
+            </p>
+          </li>
+          <li class="step-card">
+            <span class="step-number">02</span>
+            <h3>Unpacked by the Piece</h3>
+            <p>
+              Instead of forcing folks to buy full pallets, we sort goods into individual pieces and
+              occasional small bundles.
+            </p>
+          </li>
+          <li class="step-card">
+            <span class="step-number">03</span>
+            <h3>Listed &amp; Auctioned Locally</h3>
+            <p>
+              Items go up for local Facebook auctions or direct sale—with honest condition notes so
+              you know what you're bidding on.
+            </p>
+          </li>
+          <li class="step-card">
+            <span class="step-number">04</span>
+            <h3>Pick Up at the Old Church</h3>
+            <p>
+              Grab your wins locally in Emmetsburg with zero shipping fees, keeping good gear in the
+              community at real markdowns.
+            </p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Honest Condition Grading Guide -->
+    <section class="section conditions-section" id="conditions">
+      <div class="container">
+        <div class="section-header-center">
+          <p class="section-eyebrow">Know Before You Bid</p>
+          <h2 class="section-title">Simple Condition Tags</h2>
+          <p class="section-lead">
+            Every listing can carry one of three straightforward tags so bidders know what to expect
+            before commenting or stopping by.
+          </p>
+        </div>
+
+        <div class="conditions-grid">
+          <article class="condition-card condition-overstock">
+            <span class="cond-badge cond-overstock-badge">New Overstock</span>
+            <h3>Factory Sealed &amp; Unused</h3>
+            <p>
+              Shelf-pulls, seasonal closeouts, and excess retail stock. Original seals intact; outer
+              boxes may show a little shelf wear or shipping stickers.
+            </p>
+            <ul class="cond-list">
+              <li>Best bet for gifts &amp; everyday upgrades</li>
+              <li>Unopened packaging</li>
+              <li>Sample note—adjust to match store policy</li>
+            </ul>
+          </article>
+
+          <article class="condition-card condition-openbox">
+            <span class="cond-badge cond-openbox-badge">Open Box</span>
+            <h3>Previously Opened</h3>
+            <p>
+              Items with opened or damaged outer cartons. We snap clear photos and call out anything
+              noticeably missing, scuffed, or repackaged.
+            </p>
+            <ul class="cond-list">
+              <li>Usually steep discounts off retail</li>
+              <li>Check the post photos &amp; notes</li>
+              <li>Sample note—adjust to match store policy</li>
+            </ul>
+          </article>
+
+          <article class="condition-card condition-returns">
+            <span class="cond-badge cond-returns-badge">Returns (As-Is)</span>
+            <h3>Bargain Hunter Finds</h3>
+            <p>
+              Customer returns and mixed-box lots priced low for folks who don't mind a little
+              treasure hunting, DIY fixing, or reselling.
+            </p>
+            <ul class="cond-list">
+              <li>Biggest potential savings</li>
+              <li>Sold as pictured / as-is</li>
+              <li>Sample note—adjust to match store policy</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Drop & Auction Alerts Banner -->
+    <section class="alerts-section" id="alerts">
+      <div class="container alerts-inner">
+        <div class="alerts-copy">
+          <p class="section-eyebrow eyebrow-light">Never Miss a Local Deal</p>
+          <h2 class="alerts-title">Get a Heads-Up Before Auctions Go Live</h2>
+          <p class="alerts-sub">
+            Optional idea for the live site: let neighbors pick the categories they care about and
+            get a quick ping when new items are unpacked.
+          </p>
+        </div>
+
+        <form class="alerts-form" id="alertsForm" novalidate>
+          <div class="interest-chips" role="group" aria-label="Categories of interest">
+            <label class="chip-option">
+              <input type="checkbox" name="interest" value="Home & Kitchen" checked />
+              <span>Home &amp; Kitchen</span>
+            </label>
+            <label class="chip-option">
+              <input type="checkbox" name="interest" value="Tools & Hardware" checked />
+              <span>Tools</span>
+            </label>
+            <label class="chip-option">
+              <input type="checkbox" name="interest" value="Electronics" />
+              <span>Electronics</span>
+            </label>
+            <label class="chip-option">
+              <input type="checkbox" name="interest" value="Outdoor & Patio" />
+              <span>Outdoor</span>
+            </label>
+            <label class="chip-option">
+              <input type="checkbox" name="interest" value="Bigger Lots" />
+              <span>Bigger Lots</span>
+            </label>
+          </div>
+
+          <div class="alerts-input-row">
+            <label for="alertContact" class="sr-only">Email address or mobile number</label>
+            <input
+              type="text"
+              id="alertContact"
+              placeholder="Email address or mobile number"
+              required
+            />
+            <button type="submit" class="btn btn-primary">Notify Me</button>
+          </div>
+          <p class="alerts-feedback" id="alertsFeedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section faq-section" id="faq">
+      <div class="container faq-layout">
+        <div class="faq-intro">
+          <p class="section-eyebrow">Good to Know</p>
+          <h2 class="section-title">Frequently Asked Questions</h2>
+          <p class="section-lead">
+            New to Pallets O' Plenty? Here's the quick rundown on how shopping by the piece and
+            Facebook auctions work.
+          </p>
+          <a href="#visit" class="btn btn-outline">Ask a Question</a>
+        </div>
+
+        <div class="faq-list" id="faqList">
+          <details class="faq-item" open>
+            <summary>Do I have to buy a whole pallet?</summary>
+            <div class="faq-body">
+              <p>
+                Not at all! Most items are sold individually by the piece, so you can grab a single
+                kitchen appliance, tool, or household find without hauling home a 4-foot pallet.
+                Bigger bundles and box lots pop up occasionally when we have them.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>How do the Facebook auctions work?</summary>
+            <div class="faq-body">
+              <p>
+                Items are photographed and posted directly on the Pallets O' Plenty Facebook page.
+                Just comment your bid on the post before it closes—highest bid wins, and we'll
+                confirm pickup details with you right after.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Where do I pick up items I win or buy?</summary>
+            <div class="faq-body">
+              <p>
+                Pickup is right here in Emmetsburg, Iowa inside the old church. Exact street address
+                and pickup windows can be plugged into the Visit Us section below (and posted with
+                each auction).
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>How does the Watchlist on this page work?</summary>
+            <div class="faq-body">
+              <p>
+                It's a simple personal checklist stored in your browser so you can save pieces you
+                like while browsing, then copy your list to send a quick message about availability
+                or pickup. It doesn't charge anything or automatically lock an item.
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Are items new, tested, or returnable?</summary>
+            <div class="faq-body">
+              <p>
+                Inventory is a mix of new overstock, open-box items, and customer returns—so each
+                listing notes the condition honestly. (Before going live, exact inspection and
+                return policies would be confirmed and added here.)
+              </p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Do you ship items outside Emmetsburg?</summary>
+            <div class="faq-body">
+              <p>
+                The focus is local pickup in Emmetsburg and the surrounding area so prices stay
+                low and nobody gets stuck paying bulky shipping charges.
+              </p>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visit Us / Location & Inquiry -->
+    <section class="section visit-section" id="visit">
+      <div class="container">
+        <div class="section-header-split">
+          <div>
+            <p class="section-eyebrow">Local Pickup in Town</p>
+            <h2 class="section-title">Find Us in Emmetsburg</h2>
+          </div>
+          <p class="section-lead">
+            Right in Emmetsburg inside the old church—easy local pickup with none of the big-city
+            markup or shipping fees.
+          </p>
+        </div>
+
+        <div class="visit-grid">
+          <!-- Store Details -->
+          <div class="visit-card">
+            <div class="visit-card-head">
+              <h3>Location &amp; Pickup Info</h3>
+              <span class="open-badge">Emmetsburg, IA</span>
+            </div>
+
+            <address class="store-address">
+              <p class="address-line"><strong>Pallets O' Plenty</strong></p>
+              <p>Inside the Old Church</p>
+              <p>Emmetsburg, Iowa <span class="sample-note">(add exact street address)</span></p>
+            </address>
+
+            <table class="hours-table" aria-label="Store details to fill in">
+              <tbody>
+                <tr><th>Town</th><td>Emmetsburg, IA</td></tr>
+                <tr><th>Building</th><td>The Old Church</td></tr>
+                <tr><th>How We Sell</th><td>By the piece &amp; FB auctions</td></tr>
+                <tr><th>Pickup Hours</th><td class="placeholder-cell">Add weekly schedule</td></tr>
+                <tr><th>Payment</th><td class="placeholder-cell">Cash / Card / Venmo?</td></tr>
+                <tr><th>Phone / Email</th><td class="placeholder-cell">Add contact info</td></tr>
+                <tr><th>Facebook</th><td class="placeholder-cell">Add page URL</td></tr>
+              </tbody>
+            </table>
+
+            <p class="dock-note">
+              <strong>Note on this mockup:</strong> Exact address, pickup times, phone number, and
+              Facebook links were intentionally left as placeholders so nothing gets guessed wrong.
+            </p>
+          </div>
+
+          <!-- Schematic Town Card + Quick Inquiry Form -->
+          <div class="visit-side">
+            <div class="map-card" role="img" aria-label="Stylized Emmetsburg Iowa old church location card">
+              <svg viewBox="0 0 480 220" class="map-svg" aria-hidden="true">
+                <rect width="480" height="220" fill="#e9e4d8" />
+                <!-- Soft town blocks -->
+                <rect x="24" y="20" width="90" height="58" rx="6" fill="#dfd8c9" />
+                <rect x="132" y="20" width="84" height="58" rx="6" fill="#d3e3d6" />
+                <rect x="358" y="138" width="96" height="62" rx="6" fill="#d3e3d6" />
+                <rect x="24" y="142" width="110" height="58" rx="6" fill="#dfd8c9" />
+                <!-- Quiet small-town grid streets -->
+                <path d="M0 108 L480 108" stroke="#ffffff" stroke-width="14" />
+                <path d="M240 0 L240 220" stroke="#ffffff" stroke-width="14" />
+                <path d="M122 0 L122 220" stroke="#f7f4ee" stroke-width="8" />
+                <path d="M350 0 L350 220" stroke="#f7f4ee" stroke-width="8" />
+                <!-- Old Church Silhouette Pin -->
+                <g transform="translate(240, 88)">
+                  <circle cx="0" cy="-6" r="30" fill="#21582d" opacity="0.14" />
+                  <circle cx="0" cy="-6" r="22" fill="#21582d" />
+                  <!-- Simple steeple + roof icon -->
+                  <path d="M0 -21 L0 -15 M-2.5 -18 L2.5 -18" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" />
+                  <path d="M-8 3 V-6 L0 -13 L8 -6 V3 Z" fill="none" stroke="#ffffff" stroke-width="2" stroke-linejoin="round" />
+                  <path d="M-2.5 3 V-2.5 H2.5 V3" fill="none" stroke="#ffffff" stroke-width="1.6" />
+                  <polygon points="-7,14 7,14 0,25" fill="#21582d" />
+                </g>
+                <!-- Clean town label pill -->
+                <rect x="148" y="150" width="184" height="36" rx="18" fill="#212121" />
+                <text x="240" y="167" fill="#7ee392" font-size="9.5" font-family="IBM Plex Mono, monospace" font-weight="600" text-anchor="middle" letter-spacing="0.08em">EMMETSBURG, IOWA</text>
+                <text x="240" y="179" fill="#e8e8e2" font-size="8.5" font-family="Inter, sans-serif" text-anchor="middle">Replace with embedded Google Map</text>
+              </svg>
+              <div class="map-overlay-bar">
+                <span>Old Church Pickup &middot; Emmetsburg, IA</span>
+                <button type="button" class="btn-map-copy" id="copyLocationBtn">Copy Location</button>
+              </div>
+            </div>
+
+            <form class="inquiry-card" id="inquiryForm" novalidate>
+              <h3>Ask About an Item or Auction</h3>
+              <p class="inquiry-sub">Looking for something specific or checking pickup times?</p>
+              <div class="form-row-2">
+                <label class="field-group">
+                  <span>Your Name</span>
+                  <input type="text" id="inqName" placeholder="Your name" required />
+                </label>
+                <label class="field-group">
+                  <span>Phone or Email</span>
+                  <input type="text" id="inqContact" placeholder="Best way to reach you" required />
+                </label>
+              </div>
+              <label class="field-group">
+                <span>Message</span>
+                <textarea id="inqMessage" rows="3" placeholder="Checking on an item from this week's Facebook post..." required></textarea>
+              </label>
+              <button type="submit" class="btn btn-primary btn-block">Send Message (Demo)</button>
+              <p class="form-feedback" id="inquiryFeedback" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer (exact #212121 matching brand image) -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <img
+          src="images/palletsoplentybrand.jpg"
+          alt="Pallets O' Plenty"
+          class="footer-logo"
+          width="839"
+          height="347"
+        />
+        <p class="footer-tagline">
+          Local liquidation deals sold by the piece and through Facebook auctions inside the old
+          church in Emmetsburg, Iowa.
+        </p>
+      </div>
+
+      <div>
+        <h4 class="footer-heading">Shop</h4>
+        <ul class="footer-links">
+          <li><a href="#inventory">This Week's Finds</a></li>
+          <li><a href="#auctions">Facebook Auctions</a></li>
+          <li><a href="#conditions">Condition Guide</a></li>
+          <li><a href="#alerts">New Drop Alerts</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="footer-heading">Info</h4>
+        <ul class="footer-links">
+          <li><a href="#how-it-works">How It Works</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#visit">Emmetsburg Pickup</a></li>
+          <li><a href="#visit">Ask a Question</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="footer-heading">Concept Note</h4>
+        <p class="footer-note">
+          Spec concept mockup created with the Pallets O' Plenty logo. Sample items, prices, and
+          placeholder info are ready to swap for real inventory, hours, and Facebook links.
+        </p>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; <span id="currentYear">2026</span> Pallets O' Plenty &middot; Emmetsburg, IA</p>
+      <p>Local concept preview &middot; Shop smart &middot; Keep good gear out of landfills.</p>
+    </div>
+  </footer>
+
+  <!-- Item Details Modal -->
+  <div class="modal-backdrop" id="lotModalBackdrop" hidden>
+    <div
+      class="modal-dialog"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="lotModalTitle"
+      id="lotModal"
+    >
+      <button type="button" class="modal-close" id="closeLotModalBtn" aria-label="Close item details">
+        &times;
+      </button>
+      <div class="modal-content" id="lotModalContent"></div>
+    </div>
+  </div>
+
+  <!-- Slide-Over Watchlist Drawer -->
+  <div class="drawer-backdrop" id="watchlistBackdrop" hidden></div>
+  <aside
+    class="hold-drawer"
+    id="watchlistDrawer"
+    aria-label="Saved watchlist"
+    aria-hidden="true"
+  >
+    <div class="drawer-header">
+      <div>
+        <p class="mono-label drawer-eyebrow">SAVED FOR LATER</p>
+        <h2>Your Watchlist</h2>
+      </div>
+      <button type="button" class="drawer-close" id="closeWatchlistBtn" aria-label="Close watchlist">
+        &times;
+      </button>
+    </div>
+
+    <div class="drawer-body" id="watchlistBody"></div>
+
+    <div class="drawer-footer" id="watchlistFooter" hidden>
+      <div class="hold-totals">
+        <div class="total-row">
+          <span>Est. Retail Value</span>
+          <span class="retail-strike" id="watchRetailTotal">$0</span>
+        </div>
+        <div class="total-row total-savings">
+          <span>Potential Savings</span>
+          <span id="watchSavingsTotal">$0</span>
+        </div>
+        <div class="total-row total-due">
+          <span>Sample Total</span>
+          <span id="watchPriceTotal">$0</span>
+        </div>
+      </div>
+
+      <button type="button" class="btn btn-primary btn-block" id="copyWatchlistBtn">
+        Copy List to Message on Facebook
+      </button>
+      <p class="hold-disclaimer">
+        Saving an item here doesn't reserve it—message or bid on Facebook to snag it locally.
+      </p>
+    </div>
+  </aside>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
